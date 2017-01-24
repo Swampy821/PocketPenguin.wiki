@@ -28,4 +28,8 @@ Couldn’t decide on what I wanted, a less traditional full screen menu, or a si
 
 ## **Calendar**
 
-This is basically the Program List, but without the search or filter. It’ll only show the items that the user has added. I need to make an empty state pic for this, but I’ll do that later.
+This is basically the Program List, but without the search or filter. It’ll only show the items that the user has added.
+
+## **Login Screen**
+
+This is the screen users who aren't logged in will experience when they attempt to add an item to their calendar.
