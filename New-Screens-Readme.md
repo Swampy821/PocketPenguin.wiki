@@ -24,7 +24,7 @@ In the body, the title can wrap, and below it there’ll be the time and locatio
 
 ## **Sidebar Menu**
 
-Couldn’t decide on what I wanted, a less traditional full screen menu, or a sidebar menu. Does Penguincon have a logo? Could go above the options.
+Couldn’t decide on what I wanted, a less traditional full screen menu, or a sidebar menu. Does Penguincon have a logo? Could go above the options. The sign in/out options will change based on the logged in status of the user. 
 
 ## **Calendar**
 
